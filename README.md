@@ -1,10 +1,12 @@
-# 📝 NotesMd
+# NotesMd
+
+<img width="192" height="192" alt="ic_launcher_round" src="https://github.com/user-attachments/assets/829cf315-ef51-47e5-8276-4728d6f6b81b" />
 
 NotesMd is a native Android note-taking app with full Markdown support. Built entirely in Kotlin with Clean Architecture and MVVM, it keeps business logic platform-independent. The UI uses Jetpack Compose, data is stored offline in Room with fast full-text search, and Hilt handles dependency injection.
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
@@ -15,9 +17,12 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 | 🌙 **Material You** | Clean, modern UI with dynamic theming support |
 | ⚡ **Instant Sync** | Auto-save and state restoration for seamless editing |
 
+## Preview
+
+
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 **Key architectural decisions:**
 - **Platform-independent business logic** — Domain layer has zero Android dependencies, making it fully testable and portable
@@ -26,7 +31,7 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -42,7 +47,7 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [ ] Folders support
 - [ ] Note export to PDF / HTML
