@@ -17,8 +17,19 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 | 🌙 **Material You** | Clean, modern UI with dynamic theming support |
 | ⚡ **Instant Sync** | Auto-save and state restoration for seamless editing |
 
-## Preview
+## Screenshots
 
+<div align="center">
+  <img width="180" alt="Screenshot 1" src="https://github.com/user-attachments/assets/85ad8468-0e1e-48cd-a374-f214b9e1d475" />
+  <img width="180" alt="Screenshot 2" src="https://github.com/user-attachments/assets/b172854f-1d8f-43e2-be0c-79b9792a1840" />
+  <img width="180" alt="Screenshot 3" src="https://github.com/user-attachments/assets/5bc206e9-e6b8-4180-9ad6-0faf35ebff55" />
+  <img width="180" alt="Screenshot 4" src="https://github.com/user-attachments/assets/50dcf269-a49d-402f-ba80-e1db8c1a4ce6" />
+  <img width="180" alt="Screenshot 5" src="https://github.com/user-attachments/assets/738d9eba-50ab-4f44-a34f-774075f35146" />
+  <img width="180" alt="Screenshot 6" src="https://github.com/user-attachments/assets/ccf96e82-7503-45f9-aca0-bbc6674647d2" />
+  <img width="180" alt="Screenshot 7" src="https://github.com/user-attachments/assets/1eb251e9-8eae-4e5b-b4d1-9f43b92f1af4" />
+  <img width="180" alt="Screenshot 8" src="https://github.com/user-attachments/assets/9312a17d-b371-4e5c-847f-667b6d9f64d7" />
+  <img width="180" alt="Screenshot 9" src="https://github.com/user-attachments/assets/4f6ebb0d-1db8-4779-9593-691cb8597a74" />
+</div>
 
 ---
 
