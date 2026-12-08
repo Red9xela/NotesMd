@@ -13,7 +13,7 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 | 🖊️ **Rich Markdown Editing** | Write notes in Markdown with live preview and syntax highlighting |
 | 🔍 **Full-Text Search** | Lightning-fast search across all notes via optimized Room indexing |
 | 💾 **100% Offline** | All data stored locally — no cloud, no accounts, no tracking |
-| 🏷️ **Note Organization** | Categorize and manage notes with tags/folders |
+| 🏷️ **Note Organization** | Categorize and manage notes with tags/folders (Coming soon)|
 | 🌙 **Material You** | Clean, modern UI with dynamic theming support |
 | ⚡ **Instant Sync** | Auto-save and state restoration for seamless editing |
 
