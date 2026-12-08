@@ -61,6 +61,7 @@ NotesMd is a native Android note-taking app with full Markdown support. Built en
 ## Roadmap
 
 - [ ] Folders support
+- [ ] Tags
 - [ ] Note export to PDF / HTML
 - [ ] Biometric lock for sensitive notes
 - [ ] Widget for home screen
